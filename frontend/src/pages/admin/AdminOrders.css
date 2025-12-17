@@ -1,0 +1,70 @@
+.admin-orders-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.admin-orders-title {
+  font-size: 2rem;
+  color: var(--primary-700);
+  margin-bottom: var(--spacing-2xl);
+  text-align: center;
+}
+
+.orders-table-container {
+  background: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  overflow-x: auto;
+  transition: background-color 0.3s ease;
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.orders-table thead {
+  background: var(--primary-600);
+  color: white;
+}
+
+.orders-table th,
+.orders-table td {
+  padding: var(--spacing-md);
+  text-align: left;
+}
+
+.orders-table th {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.orders-table tbody tr {
+  border-bottom: 1px solid var(--border-color);
+  transition: background 0.2s ease;
+}
+
+.orders-table tbody tr:hover {
+  background: var(--neutral-50);
+}
+
+.status-badge {
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.status-select {
+  padding: var(--spacing-sm);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.status-select:focus {
+  outline: none;
+  border-color: var(--primary-500);
+}

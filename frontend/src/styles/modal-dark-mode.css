@@ -1,0 +1,69 @@
+/* Modal dark mode improvements */
+
+/* Modal overlay */
+.modal-overlay {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+[data-theme='dark'] .modal-overlay {
+  background: rgba(0, 0, 0, 0.75);
+}
+
+/* Modal content */
+.modal-content {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+/* Modal form elements */
+.modal-content input,
+.modal-content textarea,
+.modal-content select {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+[data-theme='dark'] .modal-content input,
+[data-theme='dark'] .modal-content textarea,
+[data-theme='dark'] .modal-content select {
+  background-color: var(--bg-tertiary);
+  border-color: var(--border-color);
+  color: var(--text-primary);
+}
+
+[data-theme='dark'] .modal-content input:focus,
+[data-theme='dark'] .modal-content textarea:focus,
+[data-theme='dark'] .modal-content select:focus {
+  border-color: var(--primary-400);
+  box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.2);
+}
+
+/* Modal labels */
+.modal-content label,
+.modal-content .form-label {
+  color: var(--text-primary);
+}
+
+/* Modal headings */
+.modal-content h2,
+.modal-content h3 {
+  color: var(--text-primary);
+}
+
+[data-theme='dark'] .modal-content h2,
+[data-theme='dark'] .modal-content h3 {
+  color: var(--primary-400);
+}
+
+/* Form groups */
+.modal-content .form-group {
+  color: var(--text-primary);
+}
+
+/* Placeholder text */
+[data-theme='dark'] .modal-content input::placeholder,
+[data-theme='dark'] .modal-content textarea::placeholder {
+  color: var(--text-tertiary);
+  opacity: 0.7;
+}

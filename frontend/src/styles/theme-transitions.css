@@ -1,0 +1,115 @@
+/* Global theme transition styles */
+
+/* Add smooth transitions to all theme-aware elements */
+*,
+*::before,
+*::after {
+  transition-property: background-color, border-color, color, fill, stroke, box-shadow;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 300ms;
+}
+
+/* Exclude specific elements from transition */
+input,
+textarea,
+select,
+button:active,
+[role="button"]:active {
+  transition-duration: 0s;
+}
+
+/* Cards and containers */
+.card,
+[class*="-card"],
+[class*="card-"] {
+  background-color: var(--bg-primary);
+  border-color: var(--border-color);
+  box-shadow: var(--shadow-md);
+}
+
+/* Tables */
+table {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+thead {
+  background-color: var(--primary-600);
+  color: white;
+}
+
+tbody tr {
+  border-bottom-color: var(--border-color);
+}
+
+tbody tr:hover {
+  background-color: var(--neutral-50);
+}
+
+/* Modals */
+.modal-content,
+[class*="modal"] {
+  background-color: var(--bg-primary);
+  box-shadow: var(--shadow-xl);
+}
+
+.modal-overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+[data-theme='dark'] .modal-overlay {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+/* Forms */
+input,
+textarea,
+select {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--primary-500);
+}
+
+/* Buttons - preserve existing styles but add theme awareness */
+button {
+  transition: all 0.2s ease;
+}
+
+/* Loading states */
+.loading,
+.loading-spinner {
+  color: var(--text-secondary);
+}
+
+/* Empty states */
+.empty-cart,
+.empty-orders,
+[class*="empty-"] {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+/* Stats and badges */
+.stat-card {
+  background-color: var(--bg-primary);
+}
+
+.status-badge,
+.badge {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Action cards */
+.action-card {
+  background-color: var(--bg-primary);
+}
+
+[data-theme='dark'] .action-card:hover {
+  background-color: var(--bg-tertiary);
+}

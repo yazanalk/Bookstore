@@ -1,0 +1,224 @@
+.admin-books-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.admin-books-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.admin-books-header h1 {
+  font-size: 2rem;
+  color: var(--primary-700);
+}
+
+.create-btn {
+  background: var(--success-500);
+  color: white;
+  border: none;
+  padding: var(--spacing-md) var(--spacing-xl);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.create-btn:hover {
+  background: var(--success-600);
+  transform: translateY(-2px);
+}
+
+.books-table-container {
+  background: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  overflow-x: auto;
+  transition: background-color 0.3s ease;
+}
+
+.books-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.books-table thead {
+  background: var(--primary-600);
+  color: white;
+}
+
+.books-table th,
+.books-table td {
+  padding: var(--spacing-md);
+  text-align: left;
+}
+
+.books-table th {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.books-table tbody tr {
+  border-bottom: 1px solid var(--border-color);
+  transition: background 0.2s ease;
+}
+
+.books-table tbody tr:hover {
+  background: var(--neutral-50);
+}
+
+.action-buttons {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.edit-action-btn,
+.delete-action-btn {
+  padding: var(--spacing-xs) var(--spacing-md);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.edit-action-btn {
+  background: var(--primary-100);
+  color: var(--primary-700);
+}
+
+.edit-action-btn:hover {
+  background: var(--primary-200);
+}
+
+.delete-action-btn {
+  background: var(--error-100);
+  color: var(--error-700);
+}
+
+.delete-action-btn:hover {
+  background: var(--error-200);
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: var(--spacing-lg);
+}
+
+.modal-content {
+  background: var(--bg-primary);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-2xl);
+  max-width: 800px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  transition: background-color 0.3s ease;
+}
+
+.modal-content h2 {
+  color: var(--primary-700);
+  margin-bottom: var(--spacing-xl);
+}
+
+[data-theme='dark'] .modal-content h2 {
+  color: var(--primary-400);
+}
+
+.book-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.book-form .form-group label {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.book-form .form-input {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  border: 2px solid var(--border-color);
+}
+
+[data-theme='dark'] .book-form .form-input {
+  background-color: var(--bg-tertiary);
+  border-color: var(--border-color);
+}
+
+[data-theme='dark'] .book-form .form-input:focus {
+  border-color: var(--primary-400);
+  box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.2);
+}
+
+.modal-actions {
+  display: flex;
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-lg);
+}
+
+.submit-btn {
+  flex: 1;
+  background: var(--primary-600);
+  color: white;
+  border: none;
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.submit-btn:hover {
+  background: var(--primary-700);
+}
+
+.cancel-modal-btn {
+  flex: 1;
+  background: var(--neutral-300);
+  color: var(--text-primary);
+  border: none;
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cancel-modal-btn:hover {
+  background: var(--neutral-400);
+}
+
+@media (max-width: 768px) {
+  .admin-books-header {
+    flex-direction: column;
+    gap: var(--spacing-md);
+    align-items: stretch;
+  }
+
+  .books-table {
+    font-size: 0.85rem;
+  }
+
+  .books-table th,
+  .books-table td {
+    padding: var(--spacing-sm);
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+}
